@@ -2,6 +2,21 @@
 
 A full-stack MERN (MongoDB, Express, React, Node.js) web application for practicing timed **FBISE Section-A OMR bubble-sheet** objective papers across **Classes 9–12**, featuring instant grading, detailed explanations, attempt history, reflection notes, and an admin question manager.
 
+
+
+## Live Deployment
+
+- **Frontend (React / Vite on Vercel):** `https://fbise-board-exam-preperation-websit-ecru.vercel.app/`
+- **Backend API (Express on Vercel):** `https://fbise-board-exam-preperation-websit.vercel.app`
+- **API Health Check:** `https://fbise-board-exam-preperation-websit.vercel.app/api/health`
+- **Database:** MongoDB Atlas (M0 Free Cluster)
+
+## Login Account
+-** Roll Number: '100001'
+-** Password: 'Demo@1234'
+
+> **Deployment note:** The frontend and backend are deployed as two separate Vercel projects from this repository (using `client/` and `server/` as their respective Root Directories), with `CLIENT_ORIGIN` and `VITE_API_URL` configured as environment variables for CORS and API communication.
+
 ---
 
 ## Features
@@ -59,3 +74,5 @@ A full-stack MERN (MongoDB, Express, React, Node.js) web application for practic
     │   ├── quiz-data.json
     │   └── seed.js
     └── package.json
+
+  
